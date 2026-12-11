@@ -1,3 +1,9 @@
+> **My role (gabalja)** — AWS architecture & cost estimation, member/auth backend
+> - Moved from a single server to a multi-server AWS setup: VPC, Bastion + VPN, ALB + Auto Scaling, ECS/ECR, Lambda for AI filtering
+> - CI/CD with CodePipeline and CodeDeploy for auto-scaled instances
+> - Cut the estimated AWS cost by 60% (about $1,290 → $517 per 4 weeks, design-stage estimate)
+> - Member management for individual, business and guest users with Spring Security + JWT
+
 # CAMUS Backend
 
 
